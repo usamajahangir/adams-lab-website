@@ -23,6 +23,10 @@ const members = defineCollection({
     years: optStr,
     bio: z.string().default(''),
     interests: z.array(z.string()).default([]),
+    /** Research summary. Separate paragraphs with a blank line; lines starting with "- " become a list. */
+    summary: z.string().default(''),
+    /** Project areas the member worked on (shown as chips on their profile). */
+    projectAreas: z.array(z.string()).default([]),
     links: z
       .object({
         website: optUrl,

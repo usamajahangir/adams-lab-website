@@ -6,10 +6,12 @@
     "group": "director",
     "status": "current",
     "photo": "/images/team/ahmed-qureshi.jpg",
-    "email": "ajquresh@ualberta.ca",
+    "email": "ajqureshi@ualberta.ca",
     "years": "",
-    "bio": "",
+    "bio": "Dr. Qureshi has a strong background in mechanical engineering with degrees from top institutions. He earned his Ph.D. in Mechanical Engineering from Arts et Métiers ParisTech, France (2007-2011), where he focused on advanced research in the field. Before that, he completed an M.S. in Design Innovation & Industrial Production (2006-2007) at the same university. His journey started with a B.Sc. in Mechanical Engineering from the University of Engineering and Technology, Lahore (1998-2002). With a solid education in engineering and design, he has developed expertise in industrial production and mechanical systems.",
     "interests": [],
+    "summary": "Experienced researcher and innovator in advanced Design and Manufacturing leading extensive research and development projects in Additive Manufacturing, Robust Design, and Engineering Design. I am currently leading and collaborating on the following key projects:\n\n- Design and development of robotic wire based additive manufacturing processes\n\n- Design and development of plasma transfer arc based additive manufacturing process for oil sands operations\n\n- Geometric deviation modeling of metal additive manufacturing processes\n\n- Sub voxel micro control for geometric modeling of vat photopolymerization processes\n\n- Design and development of ferromagnetic 3D printing processes\n\n- Design and development of ferromagnetic polymer metal matrix resins\n\n- Investment casting processes - Transdisciplinary engineering design processes",
+    "projectAreas": [],
     "links": {
       "scholar": "",
       "linkedin": "",
@@ -28,17 +30,23 @@
   {
     "id": "daniella-sanchez",
     "name": "Daniella Sanchez",
-    "role": "Postdoctoral Fellow",
-    "group": "postdoc",
+    "role": "MSc Student",
+    "group": "msc",
     "status": "current",
     "photo": "/images/team/daniella-sanchez.jpg",
-    "email": "",
+    "email": "desanche@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Daniela graduated with a degree in IT Engineering from the Pontificia Universidad Católica del Ecuador. She dedicated five years to IT services management and process optimization, applying best practices to improve efficiency and operational effectiveness. Currently, she is pursuing a Master’s degree in Engineering Management at the University of Alberta in Edmonton, Canada. Since joining the team as a Graduate Research Assistant in August 2023, she has been actively involved in research projects focusing on AI-driven process monitoring and industrial automation.",
+    "interests": [
+      "Process Optimization",
+      "Lean Manufacturing",
+      "AI"
+    ],
+    "summary": "Daniela's research focuses on developing AI-driven video analytics for process monitoring and optimization in manual assembly lines. By using deep learning algorithms, her research enables automated work studies and cycle time analysis. By identifying inefficiencies and motion waste, her system aligns with lean manufacturing principles, providing real-time insights to enhance productivity. The methodology involves process mapping, data collection, model training, and action recognition, ultimately aiming to improve operational efficiency and support continuous improvement in manufacturing environments.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/daniela-sanchezs",
       "github": "",
       "orcid": "",
       "website": ""
@@ -47,28 +55,40 @@
       "Daniela Elizabeth Sanchez",
       "Daniela Sanchez"
     ],
-    "order": 100
+    "order": 14
   },
   {
     "id": "esraa-eissa",
     "name": "Esraa Eissa",
-    "role": "Postdoctoral Fellow",
-    "group": "postdoc",
+    "role": "MSc Student",
+    "group": "msc",
     "status": "current",
     "photo": "/images/team/esraa-eissa.jpg",
-    "email": "",
+    "email": "eseissa@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Esraa Eissa earned her Bachelor of Engineering in Communication and Electronics from Cairo University, Egypt. She brings over ten years of professional experience in software testing and quality assurance, with a strong foundation in both manual and automation testing using tools like Selenium WebDriver, JMeter, and Postman. Her career includes impactful roles at multinational companies, where she specialized in functional, regression, and system testing within Agile environments. Esraa recently completed a one-year role as a Research Assistant at the University of Alberta, where she worked on machine learning projects focused on neural networks, natural language processing, and large language models. She is currently in her second year of a Master of Science in Engineering Management at the University of Alberta, combining her technical expertise with strategic and analytical skills in management.",
+    "interests": [
+      "Software Quality Assurance",
+      "Automation Testing",
+      "Natural Language Processing",
+      "Neural Networks",
+      "Large Language Models",
+      "Data-Driven Decision Making",
+      "Machine Learning",
+      "Agile Development",
+      "Engineering Management"
+    ],
+    "summary": "This research explores developing a precise indoor localization system for asset tracking using LoRaWAN technology and machine learning techniques, particularly fingerprinting through RSSI (Received Signal Strength Indicator) values collected from multiple LoRa gateways. Experimental data from various locations was collected, organized, and analyzed to train a Random Forest regression model capable of predicting asset positions based on RSSI signals. The system integrates real-time data processing through structured Python code, local SQLite databases for data storage, and visualization modules, demonstrating a robust, scalable approach to accurately track and predict the coordinates of multiple moving tags in complex indoor environments.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/esraa-eissa-71041386?trk=",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 100
+    "order": 13
   },
   {
     "id": "javad-bolboli",
@@ -77,61 +97,86 @@
     "group": "postdoc",
     "status": "current",
     "photo": "/images/team/javad-bolboli.jpg",
-    "email": "",
+    "email": "bolboli@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Javad Bolboli completed his Ph.D. in AI- IoT in Busan, South Korea. He joined our team as a Postdoctoral Research Fellow in Jan. 2025",
+    "interests": [
+      "IoT & Industrial IoT (IIoT)",
+      "Digital Twin",
+      "AI for Manufacturing",
+      "Sensor Fusion",
+      "Industry 4.0",
+      "Wireless Communication",
+      "Embedded Systems",
+      "Embedded Machine Learning",
+      "IoT-Based Data Pipelines"
+    ],
+    "summary": "My research focuses on developing AI-driven digital twin systems for high-volume, high-variety manufacturing environments, leveraging IoT and Industry 4.0 principles for real-time process optimization. I work on designing scalable data pipelines and integrating sensor fusion to enable automated manufacturing monitoring and predictive analytics.\n\nKey areas of my work include:\n\nManufacturing Process Digital Twinning – Developing system models and defining a hardware-software framework to enable real-time IoT-enabled data acquisition from automated and semi-automated manufacturing systems.\n\nAI and Machine Learning for Sensor Fusion – Implementing video-based AI tools for monitoring high-variability manual assembly processes, reducing reliance on repetitive user labeling.\n\nIndustrial Data Pipelines & IoT Infrastructure – Designing scalable data pipelines for high-fidelity sensor data collection, storage, and real-time analytics to enhance manufacturing intelligence.\n\nHybrid Simulation and Prediction Models – Integrating digital twins with real-time shop floor data to enable AI-driven process optimization, plant health monitoring, and strategic decision-making.\n\nCyber-Physical Systems for Material Tracking – Developing a hybrid material tracking and localization system for enhanced production efficiency.\n\nThese efforts contribute to the advancement of Industry 4.0 by enabling smart manufacturing, predictive maintenance, and real-time quality control through AI-driven digital twins and IoT-based automation.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/j-bolboli/",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 100
+    "order": 10
   },
   {
     "id": "khulood-alqaydi",
     "name": "Khulood Alqaydi",
-    "role": "Postdoctoral Fellow",
-    "group": "postdoc",
+    "role": "MSc Student",
+    "group": "msc",
     "status": "current",
     "photo": "/images/team/khulood-alqaydi.jpg",
-    "email": "",
+    "email": "kalqaydi@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Khulood completed her Undergraduate degree from Khalifa University, Abu Dhabi, United Arab Emirates, and is currently pursuing her Master of Science from University of Alberta, Edmonton, Canada. She joined us in September 2022 and is currently an MSc Student in our team.",
+    "interests": [
+      "Additive Manufacturing",
+      "Optical Spectroscopy",
+      "Entrepreneurship"
+    ],
+    "summary": "My research focuses on advancing metal additive manufacturing by integrating spectroscopy techniques for real-time process monitoring and material assessment. The approach aims to enhance the quality of printed components during manufacturing, while minimizing the need for additional post-processing steps. To improve real-time monitoring and quality control, signal processing methods along with advanced algorithms are applied to correlate spectroscopic data with process parameters and accurately determine material composition analysis, ultimately leading to the production of superior metal components with enhanced reliability and performance.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "http://www.linkedin.com/in/khulood-alqaydi-556a9817a",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 100
+    "order": 12
   },
   {
     "id": "muhammad-irfan",
     "name": "Muhammad Irfan",
-    "role": "Postdoctoral Fellow",
-    "group": "postdoc",
+    "role": "PhD Student",
+    "group": "phd",
     "status": "current",
     "photo": "/images/team/muhammad-irfan.jpg",
-    "email": "",
+    "email": "mirfan3@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Irfan completed his Bachelor’s in Mechanical Engineering and a Master’s in Engineering Management from the University of Bolton (RAK). He is pursuing a PhD in the Adams Lab at the University of Alberta and joined the team as a Graduate Research Assistant in September 2023.",
+    "interests": [
+      "Metal 3D Printing",
+      "WAAM",
+      "Computational Numerical Analysis",
+      "Material Characterization"
+    ],
+    "summary": "Irfan’s research focuses on the manufacturing and characterization of bimetallic structures, specifically 17-4PH and Inconel 625, manufactured through Wire-Arc Additive Manufacturing (WAAM). His work includes analysing the mechanical properties of the joints through testing and material characterization. Additionally, Irfan is developing a computational numerical model for simulating the WAAM process, aiming to optimize it.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "http://www.linkedin.com/in/muhammad-irfan-219273185",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 100
+    "order": 11
   },
   {
     "id": "sajid-ullah-butt",
@@ -140,13 +185,21 @@
     "group": "staff",
     "status": "current",
     "photo": "/images/team/sajid-ullah-butt.jpg",
-    "email": "",
+    "email": "subutt@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Sajid secured his Mechanical Engineering undergraduate degree from University of Engineering and Technology, Peshawar, Pakistan in 2006 followed by Masters and PhD in Mechanical Engineering from Arts et Metiers, ParisTech, Metz France in 2008 and 2012 respectively. He served as an Assistant Professor at NUST, Pakistan before joining the University of Alberta and our group as a visiting professor and then as a Research Associate in 2022.",
+    "interests": [
+      "Advanced Manufacturing",
+      "Additive Manufacturing",
+      "Optimization",
+      "Analytical Modeling",
+      "Manufacturing System Design"
+    ],
+    "summary": "I have performed my research in advanced manufacturing with the focus on hybrid manufacturing, metal and polymer additive manufacturing, process and system optimization, process planning, analytical modelling of the mechanical systems, IIoT, machine learning, and digital twin. I have successfully supervised 19 graduate students and published 19 journal and 20+ conference papers.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/sajidullahbutt/",
       "github": "",
       "orcid": "",
       "website": ""
@@ -161,19 +214,26 @@
     "group": "staff",
     "status": "current",
     "photo": "/images/team/minahil-tauqir.jpg",
-    "email": "",
+    "email": "mtauqir@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Minahil completed her undergraduate degree at Lahore University of Management Sciences and is pursuing a Master of Science at the University of Alberta, Edmonton. She joined our team as a Graduate Research Assistant in January 2023.",
+    "interests": [
+      "Robotics",
+      "3D Printing",
+      "Hybrid Manufacturing",
+      "ROS"
+    ],
+    "summary": "My research focuses on developing hybrid manufacturing systems by integrating robotic arms with the Robot Operating System (ROS) to enable seamless coordination between additive and subtractive processes. Specifically, I work with large-scale polymer 3D printing, optimizing deposition strategies to enhance print quality and structural integrity. To improve quality control, I implement defect detection techniques and analyze point cloud data for deviation assessment. These efforts aim to enhance dimensional accuracy and surface quality, ensuring more reliable and precise hybrid manufacturing outcomes.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "http://linkedin.com/in/minahil-tauqir",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 10
+    "order": 1
   },
   {
     "id": "raghda-al-taei",
@@ -182,31 +242,48 @@
     "group": "staff",
     "status": "current",
     "photo": "/images/team/raghda-al-taei.jpg",
-    "email": "",
+    "email": "altaei@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Raghda Al Taei is a Data Scientist and Computer Engineer with a strong academic foundation in artificial intelligence, data science, and big data. She holds a Master’s degree in Computer Engineering (Artificial Intelligence) from Amirkabir University of Technology in Tehran, Iran, where her thesis focused on outlier detection methods for big data. She further specialized in Data Science through Johns Hopkins University. Currently, Raghda works as a Research Assistant - Data Scientist at the University of Alberta, where she processes and analyzes big data generated by 3D printers and uses dashboards to display data findings. Previously, she served as a Database Developer in South Korea and as an AI Researcher specializing in computer vision at Ferdowsi University in Iran. Raghda is proficient in programming languages such as SQL, R, Python, and MATLAB.",
+    "interests": [
+      "Data Science",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Statistical Modeling for Complex Datasets",
+      "Natural Language Processing (NLP)"
+    ],
+    "summary": "At the University of Alberta, Raghda manages and analyzes data generated by 3D printers using relational and non-relational databases. She builds dashboards to visualize trends, enabling the application of machine learning methods to derive conclusions and insights from processed and cleaned data. Her past projects include developing a Shiny app for next-word prediction using NLP, implementing a YOLO-based object detection system for real-time image processing, and designing novel ensemble-based outlier detection methods for big data—some of which have been published in Springer journals. Other notable works include an improved KNN algorithm for imbalanced datasets and an AdaBoost-SVM classification model, both of which address data complexity and deliver impactful solutions.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/raghda-merry-altaei-030738120?",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 20
+    "order": 6
   },
   {
     "id": "hasan-ashraf",
     "name": "Hasan Ashraf",
-    "role": "Data Scientist",
-    "group": "staff",
+    "role": "PhD Student",
+    "group": "phd",
     "status": "current",
     "photo": "/images/team/hasan-ashraf.jpg",
-    "email": "",
+    "email": "hashraf3@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Hasan Ashraf earned his undergraduate degree in Mechatronics Engineering from NUST, Pakistan, and worked as a Lab Engineer at LUMS. He is currently pursuing a PhD in Mechanical Engineering at the University of Alberta and joined the team in January 2025.",
+    "interests": [
+      "Hybrid Manufacturing",
+      "Robotics",
+      "ROS",
+      "Additive Manufacturing",
+      "Automation",
+      "Intelligent Systems"
+    ],
+    "summary": "Hasan is working on Wire Arc Metal Manufacturing, focusing on process optimization, automation, and control strategies.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
       "linkedin": "",
@@ -215,22 +292,29 @@
       "website": ""
     },
     "aliases": [],
-    "order": 21
+    "order": 7
   },
   {
     "id": "anahita-meraji",
     "name": "Anahita",
-    "role": "Data Scientist",
-    "group": "staff",
+    "role": "MSc Student",
+    "group": "msc",
     "status": "current",
     "photo": "/images/team/anahita-meraji.jpg",
-    "email": "",
+    "email": "meraji@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Anahita completed her undergraduate degree at Azad University of Karaj in Iran and is currently pursuing a Master of Science at the University of Alberta, Edmonton. She joined our team as a Graduate Research Assistant in January 2025.",
+    "interests": [
+      "Additive Materials",
+      "Robotics",
+      "3D Printing",
+      "Hybrid Manufacturing"
+    ],
+    "summary": "I have recently joined the group and in my first steps I am trying to figure out the instructions of PTAW and get confident with working with a 3D printer.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/anahita-meraji-371a05311?",
       "github": "",
       "orcid": "",
       "website": ""
@@ -238,28 +322,34 @@
     "aliases": [
       "Anahita Meraji"
     ],
-    "order": 22
+    "order": 8
   },
   {
     "id": "shriyash-waghmare",
     "name": "Shriyash Waghmare",
-    "role": "Data Scientist",
-    "group": "staff",
+    "role": "MSc Student",
+    "group": "msc",
     "status": "current",
     "photo": "/images/team/shriyash-waghmare.jpg",
-    "email": "",
+    "email": "shriyash@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Shriyash completed his undergraduate degree at MES Wadia College of Engineering, Pune university and is currently pursuing a Master of Science at the University of Alberta, Edmonton. He joined our team as a Graduate Research Assistant in May 2023.",
+    "interests": [
+      "3D Printing",
+      "Hybrid Manufacturing",
+      "Material Sciences and Characterization"
+    ],
+    "summary": "My research focuses on Additive Manufacturing, particularly Plasma Transferred Arc additive manufacturing, and the characterization of additively manufactured High Chromium White Iron. I study the microstructure, hardness, wear resistance, and other mechanical properties of High Chromium White Iron, analyzing how different welding and additive manufacturing techniques influence and enhance its mechanical properties.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/shriyash-r-waghmare-10ba55211/",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 23
+    "order": 9
   },
   {
     "id": "mohammad-keshmiri",
@@ -268,19 +358,25 @@
     "group": "phd",
     "status": "current",
     "photo": "/images/team/mohammad-keshmiri.jpg",
-    "email": "",
+    "email": "mkeshmir@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Mohammad holds an undergraduate degree in Material Engineering and an MSc in Industrial Engineering from Iran University of Science and Technology. He joined our team in May 2023 and is currently pursuing his PhD.",
+    "interests": [
+      "Additive manufacturing",
+      "Sensor fusion",
+      "Machine learning"
+    ],
+    "summary": "My research lies at the intersection of machine learning and additive manufacturing, with a focus on developing intelligent in-situ sensing systems. By leveraging advanced machine learning algorithms, I aim to enhance the monitoring, analysis, and quality assurance of as-built components, ensuring reliability and consistency in the fabrication process.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/mohammad-keshmiri/",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 100
+    "order": 2
   },
   {
     "id": "amal-alqayedi",
@@ -289,19 +385,26 @@
     "group": "msc",
     "status": "current",
     "photo": "/images/team/amal-alqayedi.jpg",
-    "email": "",
+    "email": "alqaydi@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Amal completed her undergraduate degree in Mechanical Engineering from Khalifa University, Abu Dhabi, United Arab Emirates, and is currently pursuing her Master of Science at the University of Alberta, Canada. She joined our group in September 2022 and is currently working as an MSc student.",
+    "interests": [
+      "Additive Manufacturing",
+      "Metal 3D Printing",
+      "Machine Vision and Image Processing",
+      "Quality Control"
+    ],
+    "summary": "The research focuses on optimizing process parameters for Wire Arc Additive Manufacturing (WAAM) to achieve the deposition of fully dense parts. The objectives of this study are to print a high-density 3D printed part and perform material characterization. This will be achieved by controlling process parameters and utilizing machine vision camera visualization for exposure-controlled imaging.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/amal-alqaydi-5b6907151",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 100
+    "order": 3
   },
   {
     "id": "muhammad-talha",
@@ -310,19 +413,29 @@
     "group": "msc",
     "status": "current",
     "photo": "/images/team/muhammad-talha.jpg",
-    "email": "",
+    "email": "talha4@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Talha completed his bachelor's in Computer Science and is currently pursuing his studies in Engineering Management at the University of Alberta, Edmonton. He joined the Adams Lab team in December 2023.",
+    "interests": [
+      "UX Design",
+      "AR/VR",
+      "CAD",
+      "Usability Design",
+      "Bloom's Taxonomy",
+      "Human-Computer Interaction",
+      "Machine Learning"
+    ],
+    "summary": "My research focuses on developing an augmented reality-based CAD app to simplify the CAD design and 3D modeling process. I also conduct usability studies and comparative studies with traditional CAD systems to explore the design process. Specifically, I investigate which cognitive domains are utilized during the design process and validate these findings with EEG to identify which brain regions are active during certain stages of design. I aim to map these brain regions to Bloom's Taxonomy domains to enhance understanding of cognitive processes in design.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/talha4/",
       "github": "",
       "orcid": "",
       "website": ""
     },
     "aliases": [],
-    "order": 100
+    "order": 4
   },
   {
     "id": "abdullah-mohiuddin",
@@ -330,14 +443,23 @@
     "role": "Postdoctoral Fellow",
     "group": "postdoc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/abdullah-mohiuddin.jpg",
+    "email": "amohiud2@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Dr. Abdullah completed his Undergraduate degree from NED University of Engineering and Technology, Karachi, Pakistan, Masters of Science from Middle East Technical University, Turkey and PhD from Khalifa University of Science and Technology, Abu Dhabi, UAE. He joined us in September, 2022 and is currently working as a Post doc in our team.",
+    "interests": [
+      "Robotics"
+    ],
+    "summary": "Additive Manufacturing and Application of CFD for renewable energy.\n\nAbdullah Mohiuddin is leading the projects related with Wire Arc additive Manufacturing system, hybrid 3D printing and machining, commissioning of Yaskawa GP-50 for polymer-composite additive manufacturing, commissioning of 5-axis 3D printer.\n\nOnce the platforms are commissioned several research studies will be conducted related with optimization of infill for wire arc additive manufacturing, spectral analysis for in-situ quality assessment, algorithm development for hybrid 3D printing and machining.",
+    "projectAreas": [
+      "Wire Arc directed energy deposition additive manufacutring",
+      "Hybrid manufacturing",
+      "Polymer-composite additive manufacturing",
+      "Sensor fusion and Industry 4.0"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/abdullah-mohiuddin-ph-d-e-i-t-49b5658a",
       "github": "",
       "orcid": "",
       "website": ""
@@ -351,14 +473,23 @@
     "role": "Postdoctoral Fellow",
     "group": "postdoc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/shirin-dehgahi.jpg",
+    "email": "dehgahi@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Shirin completed her Undergraduate degree from Shahid Chamran university of Ahwaz, Iran, Masters of Science from Shiraz university of technology, Iran and PhD from University of new Brunswick, Canada. She joined us in September, 2021 and is currently working as Post-doc in our team.",
+    "interests": [
+      "Additive manufacturing",
+      "material science",
+      "corrosion science"
+    ],
+    "summary": "As a postdoc, I am supervising students in their projects related to metal additive manufacturing using laser powder bed fusion (LPBF) and wire arc additive manufacturing (WAAM) systems. In addition, I am helping them in conducting material characterization.",
+    "projectAreas": [
+      "Laser Powder Bed Fusion Metal Additive Manufacturing",
+      "Wire Arc Additive Manufacturing (WAAM)"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/shirin-dehgahi-965a52196/",
       "github": "",
       "orcid": "",
       "website": ""
@@ -393,14 +524,20 @@
     "role": "Postdoctoral Fellow",
     "group": "postdoc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/yun-fei-fu.jpg",
+    "email": "yfu15@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Yun-Fei completed his Ph.D. (5 October, 2021) in Engineering at Deakin University, Australia specializing in Topology Optimization, Composite Materials, and Additive Manufacturing. He is currently a Postdoctoral Research Fellow at the University of Alberta, where he focuses on the simulation of Wire Arc Additive Manufacturing (WAAM) process.",
+    "interests": [
+      "Additive Manufacturing",
+      "Topology Optimization",
+      "Composite Materials"
+    ],
+    "summary": "My research focuses on the topology optimization algorithm named SEMDOT and the optimization of metal and fiber-reinforced composite structures, with an emphasis on designing lightweight, high-performance components for additive manufacturing. I investigate the failure behavior and optimization of fiber-reinforced composites, exploring how material properties influence topology-optimized structures. Additionally, I study the additive manufacturing processes of metal and fiber-reinforced composites, particularly addressing the manufacturability challenges of complex, topology-optimized geometries. Key areas of my work include:\n\nAdditive Manufacturing – My research focuses on topology optimization, computational modeling, and process simulation to enhance structural efficiency and manufacturability. I developed the SEMDOT topology optimization algorithm to design self-supporting, lightweight structures with improved printability and mechanical performance. My work includes Finite Element Analysis (FEA) of metal and fiber-reinforced composites and process simulations for Wire Arc Additive Manufacturing (WAAM) to address challenges like residual stresses and warping. By integrating design for additive manufacturing (DfAM) principles, I optimize lattice structures, cellular materials, and functionally graded components, ensuring both performance and manufacturability.\n\nTopology Optimization – My research focuses on developing and applying advanced optimization algorithms to design lightweight, high-performance structures. I am the principal developer of the SEMDOT algorithm, which generates smooth-edged topologies for manufacturing. My work includes non-penalized topology optimization and structural optimization of metal and fiber-reinforced composites.\n\nComposite Materials – My research focuses on the simulation, optimization, and failure analysis of fiber-reinforced composites. I have investigated progressive damage modelling and developed automated calibration methods to improve the accuracy of Finite Element Analysis (FEA) simulations for composite structures.\n\nI have authored 11 peer-reviewed journal articles as the first author and co-authored seven additional journal papers. I have also actively contributed to the academic community as a reviewer for several reputed journals, including Virtual and Physical Prototyping, Computer Methods in Applied Mechanics and Engineering, Composite Structures, Engineering Structures, Journal of Computational Design and Engineering, Computers and Structures, Advances in Engineering Software, Journal of Materials Engineering and Performance and Optimization and Engineering.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://ca.linkedin.com/in/yun-fei-fu-38285a190",
       "github": "",
       "orcid": "",
       "website": ""
@@ -417,8 +554,8 @@
     "role": "PhD Student",
     "group": "phd",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/ahmed-elsherbiny.jpg",
+    "email": "elsherbi@ualberta.ca",
     "years": "",
     "bio": "",
     "interests": [],
@@ -440,14 +577,21 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/adam-lim.jpg",
+    "email": "zhekuan@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Adam completed his Undergraduate degree from National University of Singapore, Singapore and is pursuing his Masters of Science from University of Alberta, Edmonton, Alberta. He joined us in August, 2021 and is currently an MSc Student in our team.",
+    "interests": [
+      "Additive manufacturing",
+      "composite materials"
+    ],
+    "summary": "Title: Development and optimization of a novel method of additively manufacturing polymer-ceramic-metal (cermet) composites by fused granular fabrication\n\nSpecific problems and challenges:\n\nThere is little understanding related to how a screw extruder can be used to produce highly-filled polymer parts via fused granular fabrication, and therefore, there is no consensus regarding printing process parameters and their relation on the feasibility of 3D printing such parts or on the quality of these parts. A major challenge is addressing the problem of segregation between the polymer and cermet feedstock due to the major size, shape, and density differences between these materials. Additionally, a polymer material that is environmentally friendly and non-toxic needs to be selected for this project.\n\nThis project aims to research and develop an FGF polymer-cermet composite 3D printing manuafacturing process and associated material system design for a sustainable 3D printing and sintering process for creating wear resistant metal ceramic composite end use parts.",
+    "projectAreas": [
+      "Polymer-composite additive manufacturing"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/adam-zklim",
       "github": "",
       "orcid": "",
       "website": ""
@@ -461,11 +605,19 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/ali-mulhi.jpg",
+    "email": "mulhi@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Ali completed his Undergraduate degree from Umm Al-Qura University, Mecca, Saudi Arabia, and is currently pursuing his Masters of Science from University of Alberta, Canada. He joined us in January, 2021 and is currently working as an MSc Student in our team.",
+    "interests": [
+      "Laser powder bed fusion",
+      "Primitive TPMS lattices",
+      "Process optimization"
+    ],
+    "summary": "My thesis reports the challenges that need to be addressed before any heat transfer analysis of a proposed novel cellular-walled pipe heat sink system manufactured by LPBF technique. The proper cellular structure type selection for enhanced heat transfer performance, as well as providing a detailed analysis of its dimensional trends and CAD to manufactured deviations, are investigated. Triply Periodic Minimal Surface (TPMS) lattices have been heavily investigated lately due to their superior thermo-mechanical performance compared with their lattice counterparts. The Primitive TPMS (PTPMS) showed enhanced heat transfer performance mainly due to its cell shape and thickness. Micro X-ray computed tomography (&mu;CT) and optical microscopy (OM) were utilized to conduct the lattice dimensional analysis. Increasing the PTPMS lattice cell size from 2.9 to 10 mm showed an increase in the lattice wall thickness and pore size but a decrease in the SA:Vol ratio. However, increasing the lattice porosity from 45 to 90% resulted in a decrease in the lattice wall thickness but an increase in both the SA:Vol ratio and pore size. Comparing CAD to manufactured PTPMS lattices, the resulting lattice samples showed lower wall thicknesses and higher surface area to volume (SA:Vol) ratios than designed, which is attributed to shrinkage during the building process. The printed lattice pore size and porosity values were observed to be higher than the CAD values. Moreover, the minimum PTPMS lattice wall thickness and pore size that can successfully be printed were investigated and found to be 152 &mu;m and 317 &mu;m, respectively.\n\nThe type of powder material used in manufacturing the cellular-walled pipe heat sink is another challenge. In the LPBF printing process, the printing parameters for any selected material need to be optimized to manufacture fully dense parts. 2507 super duplex stainless steel (2507 SDSS) is a promising material that was selected for manufacturing the proposed heat sink system. The printing parameters for 2507 SDSS, namely: laser power, scan speed, and hatch distance, were optimized. The response surface methodology was used in generating a detailed design of experiment to investigate the different pore formation types over a wide energy density range (22.22 - 428.87 J/mm3), examine the effects of each process parameter and their interactions on the resulting porosity, and identify an optimized parameter set for producing highly dense parts. Different process parameters showed different pore formation mechanisms, with lack-of-fusion, metallurgical or gas, and keyhole regimes being the most prevalent pore types identified. An optimal energy density process window from 68.24 J/mm3 to 126.67 J/mm3 is identified for manufacturing highly dense (&ge;99.6%) 2507 SDSS parts. Furthermore, an optimized printing parameter set at a laser power of 217.4 W, a scan speed of 1735.7 mm/s, and a hatch distance of 51.3 &micro;m was identified, which was able to produce samples with 99.961% relative density. Using the optimized parameter set, the as-built 2507 SDSS sample had a ferrite phase fraction of 89.3% with a yield and ultimate tensile strength of 1115.4 &plusmn; 120.7 MPa and 1256.7 &plusmn; 181.9 MPa, respectively.",
+    "projectAreas": [
+      "Laser Powder Bed Fusion and Metal Additive Manufacturing"
+    ],
     "links": {
       "scholar": "",
       "linkedin": "",
@@ -482,14 +634,20 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/almas-sahar.jpg",
+    "email": "asahar1@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Almas completed her undergraduate degree from NED University, Pakistan. She is pursuing a Master of Science at the University of Alberta, Canada. She joined ADAMS lab as a Research Assistant in September 2022 and has worked on some projects since then.",
+    "interests": [
+      "Industrial Automation",
+      "Industrial Networking & Protocols",
+      "Industrial Robots"
+    ],
+    "summary": "Her research focuses on the design and development of an advanced Hybrid Manufacturing System that integrates both additive and subtractive manufacturing processes. The additive subsystem leverages a state-of-the-art Wire Arc Additive Manufacturing (WAAM) setup, utilizing a 6-axis FANUC robotic manipulator paired with the cutting-edge ESAB Aristo Edge 500R robotic welding system. Complementing this, the subtractive subsystem features a retrofitted Bridgeport CNC milling machine equipped with Beckhoff servo drives, servo motors, and a PLC for precise control. This integrated system is engineered to deliver superior hybrid manufacturing outcomes, combining the strengths of both processes to enhance surface finish, dimensional accuracy, and overall production efficiency.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "http://www.linkedin.com/in/almas-sahar-08121993",
       "github": "",
       "orcid": "",
       "website": ""
@@ -503,11 +661,18 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
+    "photo": "/images/team/andrea-rodriguez.jpg",
     "email": "",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Andrea Mariette earned her Bachelor's degree in Mechanical Electrical Engineering and is currently pursuing a Master of Science in Engineering Management at the University of Alberta, Edmonton. She joined our team as a Graduate Research Assistant in September 2023.",
+    "interests": [
+      "Image processing",
+      "infrared cameras",
+      "thermography",
+      "additive manufacturing"
+    ],
+    "summary": "My research focuses on temperature correction in multi-material systems using image processing techniques. I work on improving infrared camera accuracy by analyzing thermal images and adjusting temperature readings based on emissivity variations. By refining temperature measurement methods, my work enhances the reliability and precision of thermal imaging for industrial applications, including additive manufacturing and other high-temperature environments.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
       "linkedin": "",
@@ -526,14 +691,20 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/anish-abraham-philip.jpg",
+    "email": "aphilip@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Anish Abraham completed his Undergraduate degree from Indian Institute of Information Technology, Kancheepuram, India and is currently doing his Masters of Science from University of Alberta, Canada. He joined us in May, 2022 and is currently working as an MSc Student in our team.",
+    "interests": [
+      "Composite materials and additive manufacturing"
+    ],
+    "summary": "I am working on developing a system for 3D printing continuous carbon fiber with PEEK at industrial scale. The aerospace and biomedical industry utilizes composite materials and PEEK polymer for many structural application. But the bottle neck for manufacturing composite material parts are the requirement of heavy machineries like autoclaves, molds, winding machines etc. These machines are limited in versitlity of the parts that can be manufactured and time consuming.\n\nSome of the challenges associated with the development of an additive manufacturing system for continuous fiber printer are that, it cannot take advantage of the existing printing paths used by polymer printers. PEEK is an engineering thermoplastic that has enhanced mechanical, chemical and thermal properties, with this comes the challenges of handling such polymers at its high melting temperatures. Due to the high viscosity of molten PEEK impregnating carbon fiber with the polymer is a challenge.\n\nThe solution designed uses a screw based extrusion system that has a carbon fiber impregnation module attached as its nozzle. The printing will be performed using robotic arm to follow the non-planar intricate path required for continuous carbon fiber.\n\nAs the polymer extrusion technology is developed enough,initial step involved choosing an extruder that has the capability of extruding PEEK. To optimize the printing parameters for PEEK, a large scale printer was assembled with the extruder purchased. The PEEK printing properties will thoroughly studied before incorporating carbon fiber into printing.\n\nA novel nozzle is to be designed and developed in which carbon fiber can be impregnated with PEEK and fiber can be cut at required locations.\n\nThe mechanical system for the large scale PEEK 3D printer has been developed so far. Design works for the fiber printing nozzle has also commenced.",
+    "projectAreas": [
+      "Polymer-composite additive manufacturing"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "http://www.linkedin.com/in/anish-abraham-philip",
       "github": "",
       "orcid": "",
       "website": ""
@@ -547,14 +718,26 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/braian-rivera.jpg",
+    "email": "braian@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Braian completed his undergraduate degree from Universidad Tecnológica de Panamá and is currently pursuing a Master of Science at the University of Alberta, Edmonton. He joined our team as a Graduate Research Assistant in January 2023 and is fully funded through a Panamanian overnment scholarship (SENACYT). His expertise includes, quality assurance, quality control, and the application of ISO standards to enhance process efficiency.",
+    "interests": [
+      "Lean Manufacturing",
+      "Discrete Event Simulation",
+      "Continuous Improvement",
+      "Line Balancing",
+      "Time study",
+      "Quality Control",
+      "Process standardization",
+      "Process efficiency",
+      "Production planning and capacity"
+    ],
+    "summary": "Braian’s research centers on developing a highly detailed Discrete Even Simulation (DES) model for high-mix, high-volume production systems with the identification of all the possible variables that can have an impact in the overall system. It integrates lean manufacturing tools to accurately represent the current state of operations, identify inefficiencies, and uncover opportunities for process improvement. His work involves raw material analysis, product architecture identification, time studies, Value Stream Mapping (VSM) implementation, line balancing, and simulating both current and optimized future states to evaluate potential improvements.",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/braianrivera?",
       "github": "",
       "orcid": "",
       "website": ""
@@ -568,14 +751,23 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/faiza-zehra.jpg",
+    "email": "fzehra1@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Faiza completed her undergraduate degree at COMSATS University Islamabad and is currently pursuing a Master of Science degree in Engineering Management at the University of Alberta, Edmonton. She joined our team as a Graduate Research Assistant in January 2023.",
+    "interests": [
+      "IoT",
+      "Smart Manufacturing",
+      "Sensor Fusion",
+      "Real-Time Monitoring",
+      "Industry 4.0",
+      "Vibration Analysis"
+    ],
+    "summary": "My research is centered on the development of an advanced sensor architecture for manufacturing processes, enabling the real-time acquisition and analysis of critical process parameters essential for process tracking and optimization. This framework integrates cutting-edge data acquisition techniques to enhance production monitoring, throughput analysis, and operational efficiency. Additionally, my research extends to machine health monitoring, focusing on vibration analysis strategies to minimize downtime and improve overall equipment effectiveness (OEE). By leveraging intelligent sensing systems and data-driven insights, this work aims to contribute to the advancement of smart manufacturing and Industry 4.0 initiatives",
+    "projectAreas": [],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/faiza-z-22b95a118/",
       "github": "",
       "orcid": "",
       "website": ""
@@ -589,14 +781,22 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/michael-kwak.jpg",
+    "email": "ykwak@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Michael completed his Undergraduate degree as well as Masters of Science from University of Alberta, Edmonton, Alberta. He worked with us between January, 2020 to January, 2023 as an MSc Student.",
+    "interests": [
+      "Additive Manufacturing",
+      "Control Systems and Machine Learning"
+    ],
+    "summary": "Wire Arc Additive Manufacturing (WAAM) is receiving significant attention from many industries as a viable method of manufacturing as it has a high deposition rate, production rate, and cost efficiency. However, numerous challenges still need to be addressed and overcome to ensure the geometrical accuracy of the manufactured goods produced. As the number of deposited layers increases, geometrical errors increase, and the accumulated heat becomes significant, leading to the undesirable slumping of the beads. The quality of the part can be enhanced through in-situ real-time feedback control. However, as WAAM is a time-variant process that is highly non-linear and multi-dimensional, it is difficult to model the relation between the process parameters and the final quality of the produced part.\n\nTo address this challenge, a sensor-based in-situ data-driven process control framework integrated with machine learning (ML) is proposed to iteratively learn from the feedback, the impacts of various process parameters to ultimately control the geometry of a single-bead multi-layer part to conform to desired geometrical specifications.\n\nThe proposed control framework is then implemented and validated on a custom robotic large-scale WAAM system. The experiment result showed that the beads printed with the proposed control framework had a noticeable improvement in both consistency and following the user-specified bead’s geometry, in comparison to traditional printing beads.",
+    "projectAreas": [
+      "Wire Arc directed Energy Deposition Additive Manufacturing.",
+      "Sensor Fusion and Industry 4.0"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/yeon-kyu-michael-kwak-bb9ba7132/",
       "github": "",
       "orcid": "",
       "website": ""
@@ -610,14 +810,22 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/piyush-arora.jpg",
+    "email": "parora2@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Piyush completed his Undergraduate degree from Vellore Institute of Technology, India and is doing his Masters of Science from University of Alberta, Canada. He joined us in January, 2021 and is currently an MSc Student in our team.",
+    "interests": [
+      "Design & Manufacturing",
+      "Additive Manufacturing",
+      "Automotive"
+    ],
+    "summary": "Title – Design & Development of a Hybrid Manufacturing system for Rapid Investment Casting\n\nMy project is to design and develop a hybrid manufacturing system that can be utilized for investment casting technique for small batch or customized part production by ensuring that it will have an affordable lead time and cost. Secondly, it must target the drawbacks of conventional investment casting process.\n\nTo achieve the objectives, the plan is to scrutinize on the potential large scale additive manufacturing techniques that can 3D print wax sacrificial pattern. Furthermore, the printing parameters need to be optimized to achieve reliable patterns all the time. Since, it would be a large scale 3D printed pattern, so I have to eliminate the significant stair-case errors and layer bumps. For the purpose, I would utilize a substractive module to machine the wax to acquire perfect smooth surface finish. After that I have to look for another additive module that can 3D print ceramic/gypsum slurry around my machined wax pattern followed by its printing parameters optimization. The extrudate from the second additive module would fabricate a mould for molten metal. Once, the mould is dried, then the procedure in conventional investment casting like dewaxing and pouring molten metal into the ceramic/gypsum mould would follow.\n\nSo far I have decided to use large scale pellet extruder as my additive module for the wax. It takes pellets as a feedstock material and delivers a filament bead by melting it in between the barrel and screw clearance using the heaters and compression force of barrel-screw assembly.\n\nFor the ceramic/gypsum slurry 3D printing, a continuous feeding system developed by WASP, Italy would be utilized.",
+    "projectAreas": [
+      "Hybrid Manufacturing"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/piyush-arora-1203",
       "github": "",
       "orcid": "",
       "website": ""
@@ -631,14 +839,22 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/shiyu-teng.jpg",
+    "email": "steng2@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Shiyu completed his Undergraduate degree from Hefei University of Technology, Hefei, China and completed his Masters of Science from ADaMS Lab at the University of Alberta, Canada. He joined us in September, 2019 and is currently working as a Research Assistant in our team.",
+    "interests": [
+      "3D Printing",
+      "Sensor Fusion and Machine Learning"
+    ],
+    "summary": "My research aims to comprehensively investigate the process and the control of the quality of nano-treated 7075 aluminum alloy parts manufactured using an in-situ multi-sensor WAAM system. To reach this goal, my research consists of three parts: “WAAM In-situ Multi-sensor Monitoring System Setup,” “Process Parameters Exploration,” and “Heat Management and Quality Control.”\n\nIn the “WAAM In-situ multi-sensor Monitoring System Setup” section, three sensor modules are integrated into the in-house WAAM system and the accurate emissivity of 7075NT aluminum alloy is calibrated to obtain the correct temperature from an infrared (IR) camera. In the “Process Parameters Exploration” part, the energy feature of CMT in 7075NT aluminum alloy and the most suitable parameter for fabricating the 7075NT aluminum alloy are explored. In the “Heat Management and Quality Control” section, two heat management strategies are applied to the WAAM process to control the geometrical and mechanical properties.",
+    "projectAreas": [
+      "Wire Arc Directed Energy Deposition Additive Manufacturing",
+      "Sensor Fusion and Industry 4.0"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/shiyu-teng-871216199/?originalSubdomain=ca",
       "github": "",
       "orcid": "",
       "website": ""
@@ -654,11 +870,19 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/shokoufeh-sardarian.jpg",
+    "email": "sardaria@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Shokoufeh completed her Undergraduate degree from University of Birmingham, United Kingdom and is currently pursuing her Masters of Science from University of Alberta, Canada. She joined us in September, 2021 and is currently working as a MSc Student in our group.",
+    "interests": [
+      "Additive Manufacturing",
+      "Powder Bed Fusion",
+      "Porosity Development"
+    ],
+    "summary": "Fabricating some parts with a maximum density is important in some applications while producing controllable porosity is a required property in many significant technological applications, including lightweight constructions, capillary structures, aeration or filter components, medical implants, and tissue engineering. A review of existing studies showed that LPBF process parameters development for manufacturing thin wall 17-4 PH SS with porosity of more than 50 % is not studied yet.\n\nIn this study, an additive manufacturing technology, the selective laser melting (SLM) method, was employed for the first time to fabricate the thin porous with a defined level of porosity percentage. In this study, the central composite design (CCD) method is employed to study the influence of the SLM process parameters laser power, scan speed, and hatch distance on porosity generation. Computed tomography was also employed to quantify the pore percentage.\n\nSelective laser melting of 17-4 PH stainless steel was performed with the ORLAS Coherent CREATOR 3D metal printer (Coherent, Inc., California, USA) which is equipped with an internal fiber having a maximal laser power of about 250 W at the build platform that offers superior beam quality with a diameter of 40 &micro;m.\n\nThe statistical quadratic regression model is created for the estimation of desired porosity percentage generation with high prediction accuracy. With the help of the CT analysis, it was determined that for area laser energy densities between 30.48 and 11.59 J/mm3, the average porosity percentage from 33.12 to 65.26 &mu;m can be adapted.",
+    "projectAreas": [
+      "Laser Powder Bed Fusion Metal Additive Manufacturing"
+    ],
     "links": {
       "scholar": "",
       "linkedin": "",
@@ -677,14 +901,21 @@
     "role": "MSc Student",
     "group": "msc",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/yifan-li.jpg",
+    "email": "yli3@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Yifan completed his Undergraduate degree from University of Alberta and is currently pursuing his Masters of Science also from University of Alberta, Canada. He joined us in September, 2021 and currently is a MSc Student in our team.",
+    "interests": [
+      "Hybrid investment Casting",
+      "Lattice Unit Cell structure design"
+    ],
+    "summary": "Title – Hybrid print casting of lattice structures through additive manufacturing and investment casting.\n\nMy research project deals with Hybrid print casting for metal casting applications. The project aims to develop an economical and quick manufacturing process to manufacture single and binary material lattice structures for engineering applications. The main objectives of the project are:\n\nIdentification of optimum surface roughness parameters for 3D printed patterns\n\nConsidering the lifecycle impact of different sacrificial 3D printing pattern materials\n\nCharacterization of an aluminum alloy for rapid casting applications and comparison with additive manufacturing system\n\nTechno-economic analysis of print-casting as an alternative to AM processes\n\nDeveloping relations between the cooling rate and material strength for a given material system",
+    "projectAreas": [
+      "Hybrid manufacuturing in lattice structure"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/yifan-li-530978172/",
       "github": "",
       "orcid": "",
       "website": ""
@@ -698,14 +929,23 @@
     "role": "Research Assistant",
     "group": "ra",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/abdullah-hashmi.jpg",
+    "email": "hashmi1@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Mohammad Abdullah is pursuing his Undergraduate degree from University of Alberta, Edmonton, Canada. He joined us in January, 2021 and is currently working as a Research Assistant in our team.",
+    "interests": [
+      "Robotic system integration and deployment",
+      "metal additive manufacturing",
+      "sensor integration"
+    ],
+    "summary": "I design and optimize robotic systems for graduate students. My duties involve commissioning robotic systems from start to finish, setting up software drivers for various hardware devices, and keeping up with general safety and risk management of the lab.",
+    "projectAreas": [
+      "Wire Arc directed energy deposition additive manufacutring",
+      "Sensor integration"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/mohammad-abdullah-hashmi-b79312178/",
       "github": "",
       "orcid": "",
       "website": ""
@@ -740,14 +980,18 @@
     "role": "Research Assistant",
     "group": "ra",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/jasmine-wadhwa.jpg",
+    "email": "jwadhwa@ualberta.ca",
     "years": "",
-    "bio": "",
+    "bio": "Jasmine is currently pursuing her undergraduate degree from University of Alberta, Canada. She joined us in May, 2021 and is currently working as a Research Assistant in our group.",
     "interests": [],
+    "summary": "Jasmine remodeled a GRBL driver (written in python) to efficiently send trajectory waypoints to the microcontroller buffer to define the CNC machine’s movement on a 3-axis system. This project greatly improved the coordination of the robot with the driver to execute dense trajectories successfully without lagging.",
+    "projectAreas": [
+      "Wire Arc Directed Energy Deposition Additive Manufacturing (WAAM)"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/jasmine-kaur-21032000j/",
       "github": "",
       "orcid": "",
       "website": ""
@@ -761,14 +1005,23 @@
     "role": "Research Assistant",
     "group": "ra",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/remy-samson.jpg",
+    "email": "rsamson@ualberta.ca",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Remy completed his Undergraduate degree from Lycée Marcel Gambier & Lycée Louis Le Grand, Lisieux - Paris, France and Masters of Science from Ecole national supérieure des Mines de Nancy, Nancy, France & University of Alberta, Edmonton, Alberta. He joined us in August, 2019 and is currently working as a Research Assistant in our team.",
+    "interests": [
+      "Additive manufacturing computer vision and MRO (maintenance & repair Ops)"
+    ],
+    "summary": "Automated In-situ repair of damaged industrial equipment:\n\nDesign and create a 5-axis hybrid system with integrated 3D data sensor for identification, extraction and repair of 3 dimensional areas. The system is used in an in-situ single step repair process including CNC machining and additive manufacturing. The objective was to help oil & gas manufacturers reduce their costs on key equipment maintenance and repair by providing them with a complete embedded solution for automated inspection and remanufacturing.\n\nThe solution included a software application, a 5-axis gantry system and a structured light 3D scanner. The damaged part is first scanned to recreate its digital twin. From the obtained point cloud, the damaged areas are identified and extracted. A repair strategy including pre-repair machining, metal 3D printing and subtractive finishing is then computed from the previously extracted areas. This repair strategy is eventually exported as G-code files for actual machining and 3D printing using the 5-axis gantry system.\n\nThe software solution is now available for purchase. Please see Elementiam.ca for more details.\n\nContinuous interweaving toolpath generation for 3D printing of polymer-based composite materials\n\nDesign and implementation of a computer assisted manufacturing solution for 3D printing of continuous polymer based composite materials such as carbon fiber. The project includes a python-based sequence of algorithms capable of slicing a large range of 3D models for continuous interweaving path planning computation. The objective is to provide with an additive manufacturing method to produce composite equipment with similar end quality as traditionally manufactured parts.\n\nThis method was submitted as a patent. The patent application has been submitted.",
+    "projectAreas": [
+      "Plasma transfer arc directed energy deposition additive manufacturing",
+      "Hybrid manufacturing",
+      "Quality control and metrology in advanced manufacturing",
+      "Sensor fusion and Industry 4.0"
+    ],
     "links": {
       "scholar": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/in/remy-samson-954aa31ab",
       "github": "",
       "orcid": "",
       "website": ""
@@ -782,8 +1035,8 @@
     "role": "Research Assistant",
     "group": "ra",
     "status": "alumni",
-    "photo": "",
-    "email": "",
+    "photo": "/images/team/vinay-dogra.jpg",
+    "email": "vdogra@ualberta.ca",
     "years": "",
     "bio": "",
     "interests": [],
@@ -803,11 +1056,17 @@
     "role": "Co-op Student",
     "group": "intern",
     "status": "alumni",
-    "photo": "",
+    "photo": "/images/team/lianne-tuin.jpg",
     "email": "",
     "years": "",
-    "bio": "",
-    "interests": [],
+    "bio": "Lianne completed her Undergraduate degree as well as Masters from Eindhoven University of Technology, Eindhoven, the Netherlands. She joined us in February, 2023 and is currently working as an MSc Student Intern in our team.",
+    "interests": [
+      "Additive Manufacturing"
+    ],
+    "summary": "My 14 week project will aim to develop a model of tensile properties as a function of manufacturing process conditions and material solidification for wire arc directed energy deposition additive manufacturing process. The main application area for this project will be to develop material and geometry data models for the printing of fully dense as well as hollow cylindrical truss and structural members that can be produced by the WAAM process for printing of large scale structures with application in building, aerospace, and marine sectors.",
+    "projectAreas": [
+      "Wire Arc directed energy deposition additive manufacutring"
+    ],
     "links": {
       "scholar": "",
       "linkedin": "",

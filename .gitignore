@@ -5,3 +5,6 @@ dist/
 .env.*
 .DS_Store
 npm-debug.log*
+
+# raw media drops (encode into public/media before committing)
+temp-media-files/

@@ -1,0 +1,37 @@
+---
+/**
+ * Muted looping video that only loads/plays while on screen.
+ * Respects prefers-reduced-motion (shows the poster with controls instead).
+ */
+interface Props { src: string; poster?: string; class?: string; label?: string }
+const { src, poster, class: cls = '', label = '' } = Astro.props;
+---
+
+<video
+  class:list={['auto-video', cls]}
+  data-src={src}
+  poster={poster}
+  muted
+  loop
+  playsinline
+  preload="none"
+  aria-label={label}
+></video>
+
+<script>
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const vids = document.querySelectorAll<HTMLVideoElement>('video.auto-video');
+  const load = (v: HTMLVideoElement) => {
+    if (!v.src && v.dataset.src) { v.src = v.dataset.src; v.load(); }
+  };
+  if (reduce) {
+    vids.forEach((v) => { v.controls = true; v.preload = 'none'; load(v); });
+  } else {
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+      const v = e.target as HTMLVideoElement;
+      if (e.isIntersecting) { load(v); v.play().catch(() => {}); }
+      else v.pause();
+    }), { threshold: 0.25 });
+    vids.forEach((v) => io.observe(v));
+  }
+</script>

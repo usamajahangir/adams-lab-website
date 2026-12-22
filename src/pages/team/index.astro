@@ -15,7 +15,7 @@ const alumniGroups = GROUP_ORDER.map((g) => ({ g, list: alumni.filter((m) => m.d
 ---
 
 <Base title="Team" description="Meet the researchers of the ADaMS Lab at the University of Alberta.">
-  <PageHero eyebrow="Our team" title="Team" lead={PH.lead} image="/images/site/campus.jpg" />
+  <PageHero eyebrow="Our team" title="Team" image="/images/site/campus.jpg" />
 
   {director && (
     <section class="container-x py-16 sm:py-20">
@@ -24,7 +24,11 @@ const alumniGroups = GROUP_ORDER.map((g) => ({ g, list: alumni.filter((m) => m.d
         <div>
           <p class="eyebrow">{director.data.role}</p>
           <h2 class="mt-3 text-3xl sm:text-4xl">{director.data.name}</h2>
-          <div class="mt-4 flex flex-wrap gap-2">{(director.data.interests.length ? director.data.interests : PH.interests).map((i) => <span class="chip">{i}</span>)}</div>
+          {director.data.interests.length > 0 ? (
+            <div class="mt-4 flex flex-wrap gap-2">{director.data.interests.map((i) => <span class="chip">{i}</span>)}</div>
+          ) : director.data.summary && (
+            <p class="mt-4 max-w-2xl leading-relaxed text-muted">{director.data.summary.split(/\n\s*\n/)[0]}</p>
+          )}
           <span class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-forest-700">View profile <span class="transition group-hover:translate-x-1">→</span></span>
         </div>
       </a>

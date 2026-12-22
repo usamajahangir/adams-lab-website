@@ -1,17 +1,5 @@
 [
   {
-    "id": "placeholder-news",
-    "title": "[Placeholder] News headline goes here",
-    "kind": "news",
-    "date": "2026-11-01",
-    "endDate": "",
-    "dateLabel": "",
-    "summary": "[Placeholder] One or two sentences about the news — an award, a paper, a visit, a new grant.",
-    "location": "",
-    "link": "",
-    "image": "/images/gallery/g02.jpg"
-  },
-  {
     "id": "2026-cirp-cat",
     "title": "CIRP CAT 2026",
     "kind": "event",

@@ -3,19 +3,41 @@ import { getCollection } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import PageHero from '@/components/PageHero.astro';
 import Lightbox from '@/components/Lightbox.astro';
+import AutoVideo from '@/components/AutoVideo.astro';
+import media from '@/data/media.json';
 
 const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
-const general = ['/images/gallery/g01.jpg', '/images/gallery/g02.jpg', '/images/site/hero.jpg', '/images/site/focus.jpg'];
+const videos = media.showcase.items.filter((i) => i.video);
+const seen = new Set<string>();
 const images = [
-  ...general.map((src) => ({ src, label: 'Lab' })),
+  ...media.gallery.map((src) => ({ src, label: 'Lab' })),
   ...research.flatMap((r) => [r.data.image, ...r.data.gallery].map((src) => ({ src, label: r.data.short }))),
-];
+].filter((img) => (seen.has(img.src) ? false : (seen.add(img.src), true)));
 ---
 
-<Base title="Gallery" description="Photos from the ADaMS Lab facilities.">
-  <PageHero eyebrow="Gallery" title="Gallery" lead="[Placeholder] Short intro text for the gallery goes here." image="/images/gallery/g01.jpg" />
+<Base title="Gallery" description="Photos and videos from the ADaMS Lab.">
+  <PageHero eyebrow="Gallery" title="Gallery" image="/media/hero-grinding.jpg" />
+
+  {videos.length > 0 && (
+    <section class="container-x pt-14 sm:pt-20">
+      <h2 class="text-2xl sm:text-3xl" data-reveal>Videos</h2>
+      <div class="mt-6 grid gap-4 sm:grid-cols-[2fr_1fr]">
+        {videos.map((v) => (
+          <figure class:list={['group relative overflow-hidden rounded-[1.75rem] bg-forest-950', v.orientation === 'portrait' ? 'aspect-[9/16] sm:aspect-auto' : 'aspect-video']} data-reveal>
+            <AutoVideo src={v.video!} poster={v.poster} label={v.title} class="absolute inset-0 size-full object-cover" />
+            <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest-950/90 to-transparent p-5">
+              <p class="font-serif text-lg text-white">{v.title}</p>
+              <p class="text-sm text-forest-100/75">{v.caption}</p>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+  )}
+
   <section class="container-x py-14 sm:py-20">
-    <div class="columns-1 gap-4 sm:columns-2 lg:columns-3 [&>*]:mb-4">
+    <h2 class="text-2xl sm:text-3xl" data-reveal>Photos</h2>
+    <div class="mt-6 columns-1 gap-4 sm:columns-2 lg:columns-3 [&>*]:mb-4">
       {images.map((img) => (
         <button type="button" data-lightbox={img.src} class="group relative block w-full overflow-hidden rounded-2xl" aria-label={`Open ${img.label} image`} data-reveal>
           <img src={img.src} alt="" loading="lazy" class="w-full transition duration-700 group-hover:scale-105" />

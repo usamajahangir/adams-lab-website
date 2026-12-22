@@ -5,7 +5,9 @@ import ProjectCard from '@/components/ProjectCard.astro';
 import PublicationItem from '@/components/PublicationItem.astro';
 import Avatar from '@/components/Avatar.astro';
 import { getMembers, getMemberMap, getProjects, getPublications, fmtDate } from '@/lib/content';
+import AutoVideo from '@/components/AutoVideo.astro';
 import { SITE, PH, FEATURES } from '@/site';
+import media from '@/data/media.json';
 
 const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
 const projects = await getProjects();
@@ -23,28 +25,42 @@ const stats = [
   { value: projects.length, suffix: '', label: 'Projects', hidden: !FEATURES.projects },
   { value: pubs.length, suffix: '+', label: 'Publications' },
 ].filter((s) => !s.hidden);
-const keywords = PH.keywords;
+// Marquee words: the live site's research areas and tagline (Innovate. Collaborate. Advance.)
+const keywords = [...research.map((r) => r.data.short), ...SITE.tagline.split('.').map((s) => s.trim()).filter(Boolean)];
 // Bento layout for the four research platforms
 const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[18rem]', 'min-h-[18rem]', 'lg:col-span-2 min-h-[18rem]'];
 ---
 
 <Base>
   <!-- HERO ------------------------------------------------------------ -->
-  <section class="grain relative isolate overflow-hidden bg-forest-950 text-white">
-    <div class="bg-grid mask-fade absolute inset-0 -z-10"></div>
-    <div class="pointer-events-none absolute -top-48 -left-40 -z-10 size-[44rem] rounded-full bg-forest-600/40 blur-[140px]"></div>
-    <div class="pointer-events-none absolute top-1/3 -right-40 -z-10 size-[32rem] rounded-full bg-amber-500/15 blur-[140px]"></div>
+  <section class="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-black text-white">
+    <!-- Background video (edit in src/data/media.json → hero) -->
+    <video
+      id="hero-video"
+      class="absolute inset-0 -z-30 size-full object-cover brightness-[1.15] contrast-[1.05] saturate-[1.15]"
+      src={media.hero.video}
+      poster={media.hero.poster}
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      aria-hidden="true"
+    ></video>
+    <!-- Neutral shading only where text sits (no colour tint) -->
+    <div class="absolute inset-0 -z-20 bg-gradient-to-r from-black/70 via-black/25 via-45% to-transparent"></div>
+    <div class="absolute inset-0 -z-20 bg-gradient-to-t from-black/85 via-black/10 via-35% to-black/30"></div>
 
-    <div class="container-x grid items-center gap-14 pt-36 pb-20 sm:pt-44 lg:grid-cols-12 lg:gap-10 lg:pb-28">
-      <div class="lg:col-span-6">
-        <p class="glass inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-medium text-forest-100 animate-fade-up">
+    <div class="container-x grid flex-1 items-end gap-10 pt-36 pb-12 sm:pb-16 lg:grid-cols-12">
+      <div class="lg:col-span-8">
+        <p class="glass inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-medium text-white/90 animate-fade-up">
           <span class="relative flex size-2"><span class="absolute inline-flex size-full animate-ping rounded-full bg-amber-400 opacity-75"></span><span class="relative inline-flex size-2 rounded-full bg-amber-400"></span></span>
           {SITE.university} · Edmonton
         </p>
-        <h1 class="mt-7 text-5xl leading-[1.04] !text-white sm:text-6xl xl:text-[4.25rem] 2xl:text-7xl animate-fade-up [animation-delay:80ms]">
-          Additive Design and <em class="text-gradient pr-2 font-medium">Manufacturing</em> Systems Lab
+        <h1 class="mt-6 max-w-4xl text-5xl leading-[1.04] !text-white drop-shadow-[0_2px_24px_rgba(0,0,0,0.45)] sm:text-6xl xl:text-7xl animate-fade-up [animation-delay:80ms]">
+          Additive Design and <em class="pr-2 font-medium text-amber-400">Manufacturing</em> Systems Lab
         </h1>
-        <p class="mt-7 max-w-xl font-serif text-2xl text-forest-100/90 italic animate-fade-up [animation-delay:160ms] sm:text-3xl">
+        <p class="mt-6 max-w-xl font-serif text-2xl text-white/90 italic animate-fade-up [animation-delay:160ms] sm:text-3xl">
           Innovate. Collaborate. Advance.
         </p>
         <div class="mt-9 flex flex-wrap items-center gap-3 animate-fade-up [animation-delay:240ms]">
@@ -54,59 +70,52 @@ const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[1
           </a>
           <a href="/team" class="glass inline-flex items-center gap-3 rounded-full py-2 pr-5 pl-2 text-sm font-semibold transition hover:bg-white/20">
             <span class="flex -space-x-2">
-              {withPhotos.slice(0, 3).map((m) => <Avatar name={m.data.name} photo={m.data.photo} size="sm" class="size-8 rounded-full ring-2 ring-forest-900" />)}
+              {withPhotos.slice(0, 3).map((m) => <Avatar name={m.data.name} photo={m.data.photo} size="sm" class="size-8 rounded-full ring-2 ring-black/60" />)}
             </span>
             Meet the team
           </a>
         </div>
       </div>
 
-      <!-- Visual -->
-      <div class="relative lg:col-span-6 animate-fade-up [animation-delay:200ms]">
-        <div class="relative overflow-hidden rounded-[2rem] ring-1 ring-white/15 shadow-[0_40px_120px_-30px_rgba(0,0,0,0.6)]">
-          <img src="/images/site/hero.jpg" alt="FANUC and YASKAWA robots in the ADaMS hybrid manufacturing cell" class="aspect-[4/3] w-full object-cover animate-slow-zoom" fetchpriority="high" />
-          <div class="absolute inset-0 bg-gradient-to-t from-forest-950/70 via-transparent to-transparent"></div>
-          <div class="absolute right-5 bottom-5 left-5 flex items-end justify-end gap-3">
-            <div class="glass rounded-2xl px-4 py-3">
-              <p class="text-[11px] font-semibold tracking-wider text-amber-300 uppercase">[Placeholder] Label</p>
-              <p class="mt-0.5 text-sm font-medium text-white">Image caption goes here</p>
-            </div>
-          </div>
-        </div>
-        <!-- floating cards -->
-        <div class="glass-light absolute -top-6 -right-3 hidden rounded-2xl px-5 py-4 text-forest-900 shadow-xl animate-float sm:block lg:-right-6">
-          <p class="font-serif text-3xl font-semibold"><span data-count={pubs.length}>{pubs.length}</span>+</p>
-          <p class="text-xs font-medium text-muted">peer-reviewed publications</p>
-        </div>
-        <div class="glass-light absolute -bottom-8 -left-3 hidden items-center gap-3 rounded-2xl px-4 py-3 text-forest-900 shadow-xl animate-float [animation-delay:-3s] sm:flex lg:-left-8">
-          <span class="flex size-10 items-center justify-center rounded-xl bg-forest-700 text-white">
-            <svg class="size-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg>
-          </span>
+      <!-- Right column: video label + controls -->
+      <div class="flex justify-start lg:col-span-4 lg:justify-end">
+        <div class="glass flex items-center gap-3 rounded-2xl py-2.5 pr-2.5 pl-4 animate-fade-up [animation-delay:400ms]">
+          <span class="relative flex size-2"><span class="absolute inline-flex size-full animate-ping rounded-full bg-red-500 opacity-75"></span><span class="relative inline-flex size-2 rounded-full bg-red-500"></span></span>
           <div>
-            <p class="text-sm font-semibold">{research.length} research platforms</p>
-            <p class="text-xs text-muted">[Placeholder] Sub-caption</p>
+            <p class="text-[11px] font-semibold tracking-wider text-amber-300 uppercase">{media.hero.label}</p>
+            <p class="text-sm font-medium text-white">{media.hero.caption}</p>
           </div>
+          <button id="hero-toggle" type="button" class="ml-2 flex size-9 items-center justify-center rounded-full bg-white/15 transition hover:bg-white/25" aria-label="Pause background video">
+            <svg data-icon="pause" class="size-4" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h3v14H7zM14 5h3v14h-3z" /></svg>
+            <svg data-icon="play" class="hidden size-4" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+          </button>
         </div>
       </div>
     </div>
 
-    <!-- Stats -->
-    <div class="container-x pb-14">
-      <div class:list={['glass grid grid-cols-2 divide-white/10 overflow-hidden rounded-3xl lg:divide-x', stats.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3']}>
+    <!-- Scroll cue -->
+    <a href="#stats" class="absolute bottom-5 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-1 text-[11px] tracking-[0.2em] text-white/70 uppercase transition hover:text-white sm:flex" aria-label="Scroll down">
+      Scroll
+      <span class="h-8 w-px animate-pulse bg-gradient-to-b from-white/80 to-transparent"></span>
+    </a>
+  </section>
+
+  <!-- STATS + MARQUEE (light band below the video) ------------------ -->
+  <section id="stats" class="border-b border-line bg-white">
+    <div class="container-x">
+      <div class:list={['grid divide-x divide-line', stats.length === 4 ? 'grid-cols-2 lg:grid-cols-4' : 'grid-cols-3']}>
         {stats.map((s) => (
-          <div class="px-6 py-6 lg:py-7">
-            <p class="font-serif text-4xl font-semibold text-white sm:text-5xl"><span data-count={s.value}>{s.value}</span><span class="text-amber-400">{s.suffix}</span></p>
-            <p class="mt-1 text-sm text-forest-100/60">{s.label}</p>
+          <div class="px-3 py-8 text-center sm:px-6 sm:py-10">
+            <p class="font-serif text-4xl font-semibold text-forest-700 sm:text-6xl"><span data-count={s.value}>{s.value}</span><span class="text-amber-500">{s.suffix}</span></p>
+            <p class="mt-1.5 text-xs text-muted sm:text-sm">{s.label}</p>
           </div>
         ))}
       </div>
     </div>
-
-    <!-- Marquee -->
-    <div class="relative flex overflow-hidden border-t border-white/10 bg-forest-950/60 py-5 [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]" aria-hidden="true">
+    <div class="relative flex overflow-hidden border-t border-line bg-paper py-4 [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]" aria-hidden="true">
       <div class="flex shrink-0 animate-marquee items-center gap-10 pr-10 whitespace-nowrap">
         {[...keywords, ...keywords].map((k) => (
-          <span class="flex items-center gap-10 font-serif text-xl text-forest-100/70 italic">{k}<span class="text-sm text-amber-500 not-italic">✦</span></span>
+          <span class="flex items-center gap-10 font-serif text-lg text-forest-800/70 italic">{k}<span class="text-sm text-amber-500 not-italic">✦</span></span>
         ))}
       </div>
     </div>
@@ -138,6 +147,55 @@ const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[1
           </div>
         </a>
       ))}
+    </div>
+  </section>
+
+  <!-- LAB IN MOTION (edit in src/data/media.json → showcase) -------- -->
+  <section class="grain relative isolate overflow-hidden bg-forest-950 py-24 text-white sm:py-32">
+    <div class="bg-grid mask-fade absolute inset-0 -z-10"></div>
+    <div class="pointer-events-none absolute -right-40 -bottom-40 -z-10 size-[36rem] rounded-full bg-amber-500/10 blur-[140px]"></div>
+    <div class="container-x">
+      <div class="grid gap-8 lg:grid-cols-12 lg:items-end" data-reveal>
+        <div class="lg:col-span-6">
+          <p class="eyebrow !text-amber-300">{media.showcase.eyebrow}</p>
+          <h2 class="mt-5 text-4xl !text-white sm:text-6xl">{media.showcase.title}</h2>
+        </div>
+        {media.showcase.lead && <p class="text-lg leading-relaxed text-forest-100/70 lg:col-span-6">{media.showcase.lead}</p>}
+      </div>
+
+      <div class="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-12 lg:grid-rows-[24rem_17rem]">
+        {media.showcase.items.map((item, i) => {
+          const portrait = item.orientation === 'portrait';
+          const area = research.find((r) => r.id === item.research);
+          const layout = portrait
+            ? 'lg:col-span-4 lg:row-span-2 aspect-[9/16] sm:row-span-2 lg:aspect-auto'
+            : i === 0 ? 'lg:col-span-8 aspect-video sm:col-span-2 lg:aspect-auto' : 'lg:col-span-4 aspect-[4/3] lg:aspect-auto';
+          return (
+            <figure class:list={['spotlight group relative isolate overflow-hidden rounded-[2rem] bg-forest-900 ring-1 ring-white/10', layout]} data-reveal style={`transition-delay:${i * 80}ms`}>
+              {item.video ? (
+                <AutoVideo src={item.video} poster={item.poster} label={item.title} class="absolute inset-0 -z-10 size-full object-cover transition duration-[1.2s] group-hover:scale-105" />
+              ) : (
+                <img src={item.image} alt={item.title} loading="lazy" class="absolute inset-0 -z-10 size-full object-cover transition duration-[1.2s] group-hover:scale-105" />
+              )}
+              <div class="absolute inset-0 -z-10 bg-gradient-to-t from-forest-950 via-forest-950/45 via-35% to-transparent to-65%"></div>
+              {item.video && (
+                <span class="glass absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold tracking-wide uppercase">
+                  <svg class="size-3" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>Video
+                </span>
+              )}
+              <figcaption class="absolute inset-x-0 bottom-0 p-5 sm:p-6">
+                <p class="font-serif text-xl text-white sm:text-2xl">{item.title}</p>
+                <p class="mt-1 max-w-md text-sm text-forest-100/75">{item.caption}</p>
+                {area && (
+                  <a href={`/research/${area.id}`} class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-amber-300 hover:text-amber-200">
+                    {area.data.short} <span aria-hidden="true">→</span>
+                  </a>
+                )}
+              </figcaption>
+            </figure>
+          );
+        })}
+      </div>
     </div>
   </section>
 
@@ -222,7 +280,6 @@ const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[1
         <div class="relative">
           <p class="eyebrow !text-amber-300">The people</p>
           <h2 class="mt-5 text-3xl !text-white sm:text-4xl">Team</h2>
-          <p class="mt-3 text-forest-100/70">{PH.short}</p>
           <div class="mt-8 grid grid-cols-5 gap-2">
             {withPhotos.slice(0, 10).map((m, i) => (
               <a href={`/team/${m.id}`} title={m.data.name} class:list={['block overflow-hidden rounded-2xl ring-1 ring-white/10 transition duration-300 hover:-translate-y-1 hover:ring-amber-400', i % 2 && 'translate-y-3']}>
@@ -246,7 +303,7 @@ const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[1
       <a href="/gallery" class="btn-outline">View gallery →</a>
     </div>
     <div class="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4 lg:grid-rows-2">
-      {['/images/gallery/g01.jpg', '/images/gallery/g02.jpg', '/images/research/metal-hybrid-3.jpg', '/images/research/composite-hybrid-4.jpg', '/images/research/metal-am-6.jpg'].map((src, i) => (
+      {media.gallery.slice(0, 5).map((src, i) => (
         <a href="/gallery" class:list={['group block overflow-hidden rounded-[1.5rem]', i === 0 && 'col-span-2 row-span-2']} data-reveal>
           <img src={src} alt="" loading="lazy" class:list={['size-full object-cover transition duration-700 group-hover:scale-105', i === 0 ? 'aspect-square lg:aspect-auto' : 'aspect-[4/3]']} />
         </a>
@@ -270,3 +327,19 @@ const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[1
     </div>
   </section>
 </Base>
+
+<script>
+  const video = document.getElementById('hero-video') as HTMLVideoElement | null;
+  const btn = document.getElementById('hero-toggle');
+  if (video) {
+    const icons = (playing: boolean) => {
+      btn?.querySelector('[data-icon=pause]')?.classList.toggle('hidden', !playing);
+      btn?.querySelector('[data-icon=play]')?.classList.toggle('hidden', playing);
+      btn?.setAttribute('aria-label', playing ? 'Pause background video' : 'Play background video');
+    };
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { video.pause(); video.removeAttribute('autoplay'); icons(false); }
+    btn?.addEventListener('click', () => { video.paused ? video.play() : video.pause(); });
+    video.addEventListener('play', () => icons(true));
+    video.addEventListener('pause', () => icons(false));
+  }
+</script>

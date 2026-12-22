@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "video": "/media/hero-grinding.mp4",
+    "poster": "/media/hero-grinding.jpg",
+    "label": "Grinding test",
+    "caption": "Robotic grinding, recorded in the lab"
+  },
+  "showcase": {
+    "eyebrow": "Lab in motion",
+    "title": "From the lab floor",
+    "lead": "",
+    "items": [
+      {
+        "id": "robot-grinding",
+        "title": "Robotic grinding",
+        "caption": "YASKAWA robot grinding a workpiece clamped on the positioner.",
+        "video": "/media/robot-grinding.mp4",
+        "poster": "/media/robot-grinding.jpg",
+        "orientation": "landscape",
+        "research": "metal-hybrid"
+      },
+      {
+        "id": "field-grinding",
+        "title": "Grinding data capture",
+        "caption": "Manual grinding tracked with ArUco markers.",
+        "video": "/media/field-grinding.mp4",
+        "poster": "/media/field-grinding.jpg",
+        "orientation": "portrait"
+      },
+      {
+        "id": "experiment-setup",
+        "title": "Experiment setup",
+        "caption": "Grinding and welding robots over the tilt-rotate table.",
+        "image": "/images/gallery/experiment-setup.jpg",
+        "orientation": "landscape",
+        "research": "metal-hybrid"
+      },
+      {
+        "id": "field-study",
+        "title": "Field study",
+        "caption": "Intel RealSense cameras recording a grinding operation on site.",
+        "image": "/images/gallery/field-study.jpg",
+        "orientation": "landscape"
+      }
+    ]
+  },
+  "gallery": [
+    "/images/gallery/g01.jpg",
+    "/images/gallery/g02.jpg",
+    "/images/gallery/experiment-setup.jpg",
+    "/images/gallery/field-study.jpg",
+    "/media/robot-grinding.jpg",
+    "/images/site/hero.jpg",
+    "/images/site/focus.jpg"
+  ]
+}

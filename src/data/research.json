@@ -15,7 +15,14 @@
       "/images/research/metal-hybrid-3.jpg",
       "/images/research/metal-hybrid-4.jpg"
     ],
-    "capabilities": [],
+    "capabilities": [
+      "14-DOF robotic additive–subtractive manufacturing system",
+      "FANUC robotic platform for large-scale metal additive manufacturing",
+      "YASKAWA GP180 robotic arm for precision post-processing",
+      "Vertical milling units",
+      "2-ton, 6-axis tilt-rotate table",
+      "PLC-integrated control architecture with real-time process monitoring"
+    ],
     "order": 1
   },
   {
@@ -36,7 +43,13 @@
       "/images/research/composite-hybrid-5.jpg",
       "/images/research/composite-hybrid-6.jpg"
     ],
-    "capabilities": [],
+    "capabilities": [
+      "YASKAWA GP50 polymer hybrid robotic platform",
+      "ROS-based toolchain for real-time control",
+      "Toolpath optimization and multi-axis motion planning",
+      "Process simulation with CAD, CAM and finite-element analysis",
+      "High-precision non-contact 3D metrology"
+    ],
     "order": 2
   },
   {
@@ -58,7 +71,12 @@
       "/images/research/metal-am-5.jpg",
       "/images/research/metal-am-6.jpg"
     ],
-    "capabilities": [],
+    "capabilities": [
+      "Fully open-source LPBF system",
+      "Multi-sensor fusion: spectroscopy, thermal vision and high-speed imaging",
+      "AI-driven quality assurance, defect detection and predictive optimization",
+      "WAAM platform with bidirectional twin–enabled temperature control"
+    ],
     "order": 3
   },
   {
@@ -75,7 +93,13 @@
       "/images/research/pta-1.jpg",
       "/images/research/pta-2.jpg"
     ],
-    "capabilities": [],
+    "capabilities": [
+      "PTA-AM of specialized metallic alloys and hard-facing materials",
+      "Process parameter optimization for bead geometry and dilution",
+      "Precision machining, edge preparation and metallographic sample preparation",
+      "Hardness, modulus, yield and ultimate tensile strength testing",
+      "XRM, EDS, SEM and wear testing"
+    ],
     "order": 4
   }
 ]
