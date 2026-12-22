@@ -7,7 +7,7 @@ import Avatar from '@/components/Avatar.astro';
 import { getMembers, getMemberMap, getProjects, getPublications, fmtDate } from '@/lib/content';
 import AutoVideo from '@/components/AutoVideo.astro';
 import { SITE, PH, FEATURES } from '@/site';
-import media from '@/data/media.json';
+import media from '@/lib/media';
 
 const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
 const projects = await getProjects();
@@ -34,7 +34,7 @@ const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[1
 <Base>
   <!-- HERO ------------------------------------------------------------ -->
   <section class="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-black text-white">
-    <!-- Background video (edit in src/data/media.json → hero) -->
+    <!-- Background video (edit in the Studio → Videos & gallery) -->
     <video
       id="hero-video"
       class="absolute inset-0 -z-30 size-full object-cover brightness-[1.15] contrast-[1.05] saturate-[1.15]"
@@ -150,7 +150,7 @@ const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[1
     </div>
   </section>
 
-  <!-- LAB IN MOTION (edit in src/data/media.json → showcase) -------- -->
+  <!-- LAB IN MOTION (edit in the Studio → Videos & gallery) -------- -->
   <section class="grain relative isolate overflow-hidden bg-forest-950 py-24 text-white sm:py-32">
     <div class="bg-grid mask-fade absolute inset-0 -z-10"></div>
     <div class="pointer-events-none absolute -right-40 -bottom-40 -z-10 size-[36rem] rounded-full bg-amber-500/10 blur-[140px]"></div>

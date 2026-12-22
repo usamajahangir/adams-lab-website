@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Sent by the Sanity webhook when content is published in the Studio
+  repository_dispatch:
+    types: [sanity-publish]
 
 permissions:
   contents: read

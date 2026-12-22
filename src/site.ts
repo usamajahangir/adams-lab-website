@@ -1,23 +1,27 @@
-// Site-wide text and contact details are edited in src/data/site.json
-import data from '@/data/site.json';
+// Site-wide text and contact details are edited in the Studio under "Lab info & contact".
+import { sanity } from '@/lib/sanity';
 
-export const FEATURES = data.features;
+const data = await sanity.fetch<Record<string, string | undefined>>(`*[_id == "siteSettings"][0]`);
+if (!data) throw new Error('Sanity: "Lab info & contact" (siteSettings) has not been published.');
+
+/** Sections switched off until they have real content. */
+export const FEATURES = { projects: false };
 
 export const SITE = {
-  name: data.name,
-  fullName: data.fullName,
-  tagline: data.tagline,
-  description: data.focus,
-  focus: data.focus,
-  contactHeading: data.contact.heading,
-  contactLead: data.contact.lead,
-  contactNote: data.contact.note,
-  footerName: data.contact.labName,
-  university: data.contact.university,
-  building: data.contact.building,
-  address: data.contact.address,
-  email: data.contact.email,
-  mapUrl: data.contact.mapUrl,
+  name: data.name ?? 'ADaMS Lab',
+  fullName: data.fullName ?? '',
+  tagline: data.tagline ?? '',
+  description: data.focus ?? '',
+  focus: data.focus ?? '',
+  contactHeading: data.contactHeading ?? 'Contact Us',
+  contactLead: data.contactLead ?? '',
+  contactNote: data.note ?? '',
+  footerName: data.labName ?? '',
+  university: data.university ?? '',
+  building: data.building ?? '',
+  address: data.address ?? '',
+  email: data.email ?? '',
+  mapUrl: data.mapUrl ?? '',
 };
 
 export const NAV = [

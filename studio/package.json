@@ -1,0 +1,26 @@
+{
+  "name": "adams-lab-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sanity Studio for editing the ADaMS Lab website",
+  "type": "module",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "deploy-schema": "sanity schemas deploy",
+    "import": "node migrations/import-json.mjs"
+  },
+  "dependencies": {
+    "@sanity/icons": "^5.4.1",
+    "@sanity/vision": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0"
+  },
+  "devDependencies": {
+    "@sanity/client": "^8.18.0",
+    "typescript": "^5.8.0"
+  }
+}

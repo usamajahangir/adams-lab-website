@@ -6,7 +6,7 @@ import ProjectCard from '@/components/ProjectCard.astro';
 import Lightbox from '@/components/Lightbox.astro';
 import AutoVideo from '@/components/AutoVideo.astro';
 import { PH, FEATURES } from '@/site';
-import media from '@/data/media.json';
+import media from '@/lib/media';
 
 export async function getStaticPaths() {
   const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
@@ -14,7 +14,7 @@ export async function getStaticPaths() {
 }
 const { entry, next } = Astro.props;
 const projects = FEATURES.projects ? (await getCollection('projects')).filter((p) => p.data.area.id === entry.id) : [];
-// Videos/photos from src/data/media.json tagged with this research area
+// Videos/photos from the Studio (Videos & gallery) tagged with this research area
 const featuredMedia = media.showcase.items.filter((m) => m.research === entry.id);
 ---
 

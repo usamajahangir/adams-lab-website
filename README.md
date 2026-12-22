@@ -1,97 +1,83 @@
 # ADaMS Lab Website
 
 Website of the **Additive Design and Manufacturing Systems (ADaMS) Lab**, University of Alberta.
-Built with [Astro](https://astro.build) + Tailwind CSS. All content lives in JSON files in `src/data/`. There is no database.
+Built with [Astro](https://astro.build) + Tailwind CSS. Content is edited in [Sanity](https://www.sanity.io)
+and baked into a static site at build time.
 
-## Run locally
+```
+studio/   Sanity Studio: the editing app (hosted at https://adams-lab.sanity.studio)
+src/      Astro website: reads published content from Sanity when it builds
+```
+
+## Editing content (no code needed)
+
+1. Open **https://adams-lab.sanity.studio** and sign in.
+2. Edit a team member, research area, event, publication, *Lab info & contact* or *Videos & gallery*.
+3. Click **Publish**. The site rebuilds and the change is live in about 2 minutes.
+
+Drafts are private until published. Every document keeps a full history (⋯ → *Review changes*), so
+mistakes can be restored. Editors are invited at [sanity.io/manage](https://www.sanity.io/manage) → project
+*ADaMS Lab Website* → *Members* (give content editors the **Editor** role).
+
+What lives where in the Studio:
+
+| Studio item | On the site |
+|---|---|
+| Lab info & contact | Lab name, tagline, research-focus text, footer and Contact page details |
+| Videos & gallery | Home page background video, "From the lab floor" videos/photos, Gallery photos |
+| Team | Team page and profile pages (`/team/<web address>`), current members and alumni |
+| Research areas | Home page cards and `/research/<web address>` pages |
+| Events & news | Events on the home page |
+| Publications | Publications page and each tagged member's profile |
+
+Tagging lab members on a publication makes it appear on their profile page automatically.
+
+## Run locally (developers)
 
 ```bash
 npm install
-npm run dev        # http://localhost:4321 — updates live as you edit
-npm run build      # production build into dist/
+npm run dev            # website at http://localhost:4321 (reads published Sanity content)
+npm run build          # production build into dist/
+
+cd studio
+npm install
+npm run dev            # Studio at http://localhost:3333
+npm run deploy         # publish Studio changes (schema/forms) to adams-lab.sanity.studio
 ```
 
-## Editing content
+Run `npx sanity login` in `studio/` once before deploying the Studio.
+The website needs no token: the Sanity dataset is public and read-only from the site.
 
-Everything you normally need to change is in **`src/data/`**:
+### Changing the forms
 
-| File | What it holds |
-|---|---|
-| `site.json` | Lab name, tagline, research-focus text, **contact details** (address, email, map link), feature switches |
-| `team.json` | **Team members**: name, role, group, photo, email, bio, interests, links, current/alumni |
-| `research.json` | The four **research areas**: titles, summary, description paragraphs, images, gallery, capabilities |
-| `publications.json` | **Publication list**, which can also be filled automatically (see below) |
-| `news.json` | **News & events** shown on the home page |
-| `projects.json` | Projects (currently hidden, see *Feature switches*) |
+Fields are defined in `studio/schemaTypes/`. If you add a field, also map it in the matching
+loader in `src/content.config.ts` (or `src/site.ts` / `src/lib/media.ts`) and add it to the Zod schema
+there, then `npm run deploy` in `studio/`.
 
-Each item has an `"id"`. Keep it unique, lowercase and hyphenated (e.g. `"jane-doe"`).
-If a value is wrong (bad email, unknown member id, missing required field), `npm run build` stops and names the problem.
-
-### Team member example
-
-```json
-{
-  "id": "jane-doe",
-  "name": "Jane Doe",
-  "role": "MSc Student",
-  "group": "msc",
-  "status": "current",
-  "photo": "/images/team/jane-doe.jpg",
-  "email": "jane@ualberta.ca",
-  "years": "2025 – present",
-  "bio": "First paragraph.\n\nSecond paragraph.",
-  "interests": ["Wire arc AM", "Machine learning"],
-  "links": { "scholar": "", "linkedin": "", "github": "", "orcid": "", "website": "" },
-  "aliases": ["J. Doe"],
-  "order": 100
-}
-```
-
-- `group`: `director` · `postdoc` · `staff` · `phd` · `msc` · `ra` · `intern`
-- `status`: `current` or `alumni`. Alumni are listed under *Alumni* on the Team page.
-- Put square photos in `public/images/team/`. Leave a field as `""` if you don't have it yet.
-- `aliases`: other spellings of the name used on papers, so publications get tagged automatically.
-- `order`: lower numbers appear first within the same group.
-
-### Tagging members (how profiles fill themselves)
-
-Add member ids to a publication's `"members"` list:
-
-```json
-"members": ["ahmed-qureshi", "sajid-ullah-butt"]
-```
-
-The publication then appears automatically on each tagged member's profile page (`/team/<id>`).
-A typo in an id fails the build, so broken tags are caught before deploying.
-
-### Importing publications
+### Importing publications from OpenAlex
 
 ```bash
-npm run import:pubs                   # add new papers from OpenAlex since 2018
-npm run import:pubs -- --since 2015
-npm run import:pubs -- --dry-run      # preview only
+node --env-file=studio/.env.local scripts/import-openalex.mjs             # add new papers since 2018
+node --env-file=studio/.env.local scripts/import-openalex.mjs --dry-run   # preview only
 ```
 
-New papers are appended to `publications.json`, and lab members are tagged by matching author names
-to each member's `name` and `aliases`. Existing entries are never changed.
+New papers are created in Sanity and lab members are tagged by matching author names to each member's
+name and *Name spellings on papers*. Existing publications are never changed.
+`studio/.env.local` must contain `SANITY_AUTH_TOKEN` (an Editor token from sanity.io/manage → API → Tokens).
 
-### Feature switches
+### Original content
 
-In `site.json → "features"`:
-
-- `"projects": false` hides the Projects page, menu item, home-page section and profile project lists.
-  Set it to `true` and move `src/pages/_projects/` back to `src/pages/projects/` to turn projects on again.
-
-## Placeholder content
-
-Text copied from the old site is used as-is. Anything the old site did not have is filled with
-dummy text starting with **`[Placeholder]`**. Search the project for `[Placeholder]` to find it all.
-Shared placeholder strings live in `PH` in `src/site.ts`.
+`studio/migrations/seed/` holds the JSON the site used before Sanity, and
+`studio/migrations/import-json.mjs` is the script that imported it. Projects (currently hidden, see
+`FEATURES` in `src/site.ts`) are still read from `src/data/projects.json`.
 
 ## Deploying
 
 Pushing to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`).
-Enable it in **Settings → Pages → Source: GitHub Actions**. To serve on `adams-lab.ca`,
+Publishing in the Studio triggers the same workflow through a Sanity webhook
+(`repository_dispatch` event `sanity-publish`).
+
+Enable Pages in **Settings → Pages → Source: GitHub Actions**. To serve on `adams-lab.ca`,
 add `public/CNAME` containing `www.adams-lab.ca` and point the domain's DNS at GitHub Pages.
 
 Old Wix URLs (`/team-1`, `/s-projects-basic`, …) redirect to the new pages (see `astro.config.mjs`).
