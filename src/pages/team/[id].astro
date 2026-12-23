@@ -6,7 +6,8 @@ import ProjectCard from '@/components/ProjectCard.astro';
 import PublicationItem from '@/components/PublicationItem.astro';
 import MemberCard from '@/components/MemberCard.astro';
 import { getMemberWork, getMemberMap, sortMembers } from '@/lib/content';
-import { FEATURES } from '@/site';
+import { FEATURES, SITE } from '@/site';
+import { abs, clip, ORG_ID } from '@/lib/seo';
 
 export async function getStaticPaths() {
   return (await getCollection('members')).map((entry) => ({ params: { id: entry.id }, props: { entry } }));
@@ -50,9 +51,25 @@ const linkMeta: Record<string, { label: string; icon: string }> = {
   researchgate: { label: 'ResearchGate', icon: 'M4 3h16v18H4zM9 8v8m0-8h3a2 2 0 010 4H9m3 0l3 4' },
 };
 const links = Object.entries(d.links).filter(([, v]) => v) as [string, string][];
+
+// Search metadata: bio as the snippet, plus a schema.org Person
+const metaDescription = bioParas[0] ?? `${d.name} — ${d.role} at the ${SITE.name}, ${SITE.university}.`;
+const person = {
+  '@type': 'Person',
+  '@id': abs(`/team/${entry.id}/#person`),
+  name: d.name,
+  jobTitle: d.role,
+  description: bioParas[0] ? clip(bioParas[0], 300) : undefined,
+  image: d.photo ? abs(d.photo) : undefined,
+  email: d.email ? `mailto:${d.email}` : undefined,
+  url: abs(`/team/${entry.id}/`),
+  sameAs: links.length ? links.map(([, v]) => v) : undefined,
+  knowsAbout: d.interests.length ? d.interests : undefined,
+  [d.status === 'alumni' ? 'alumniOf' : 'affiliation']: { '@id': ORG_ID },
+};
 ---
 
-<Base title={d.name} description={`${d.name} — ${d.role} at the ADaMS Lab, University of Alberta.`} image={d.photo}>
+<Base title={d.name} description={metaDescription} image={d.photo} imageAlt={`Portrait of ${d.name}`} ogType="profile" crumbs={[['Team', '/team/']]} schema={[person]}>
   <!-- Profile header -->
   <section class="grain relative isolate overflow-hidden bg-forest-950 text-white">
     <div class="bg-grid mask-fade absolute inset-0 -z-10"></div>

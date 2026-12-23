@@ -8,6 +8,7 @@ import { getMembers, getMemberMap, getProjects, getPublications, fmtDate } from 
 import AutoVideo from '@/components/AutoVideo.astro';
 import { SITE, PH, FEATURES } from '@/site';
 import media from '@/lib/media';
+import { organization, website } from '@/lib/seo';
 
 const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
 const projects = await getProjects();
@@ -31,7 +32,7 @@ const keywords = [...research.map((r) => r.data.short), ...SITE.tagline.split('.
 const bento = ['lg:col-span-2 lg:row-span-2 min-h-[22rem] lg:min-h-0', 'min-h-[18rem]', 'min-h-[18rem]', 'lg:col-span-2 min-h-[18rem]'];
 ---
 
-<Base>
+<Base schema={[organization(), website()]}>
   <!-- HERO ------------------------------------------------------------ -->
   <section class="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-black text-white">
     <!-- Background video (edit in the Studio → Videos & gallery) -->

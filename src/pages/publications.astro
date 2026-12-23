@@ -2,7 +2,8 @@
 import Base from '@/layouts/Base.astro';
 import PageHero from '@/components/PageHero.astro';
 import PublicationItem from '@/components/PublicationItem.astro';
-import { getPublications, getMemberMap, getMembers } from '@/lib/content';
+import { getPublications, getMemberMap, getMembers, doiUrl } from '@/lib/content';
+import { ORG_ID } from '@/lib/seo';
 
 const pubs = await getPublications();
 const memberMap = await getMemberMap();
@@ -10,10 +11,28 @@ const years = [...new Set(pubs.map((p) => p.data.year))].sort((a, b) => b - a);
 const types = [...new Set(pubs.map((p) => p.data.type))];
 const taggedIds = new Set(pubs.flatMap((p) => p.data.members.map((m) => m.id)));
 const members = (await getMembers()).filter((m) => taggedIds.has(m.id)).sort((a, b) => a.data.name.localeCompare(b.data.name));
+// schema.org list of the papers, so search engines can connect them to the lab
+const pubSchema = {
+  '@type': 'CollectionPage',
+  name: 'Publications',
+  about: { '@id': ORG_ID },
+  hasPart: pubs.map((p) => {
+    const link = doiUrl(p.data.doi) ?? p.data.url;
+    return {
+      '@type': 'ScholarlyArticle',
+      headline: p.data.title,
+      author: p.data.authors.map((name) => ({ '@type': 'Person', name })),
+      datePublished: p.data.date ? p.data.date.toISOString().slice(0, 10) : String(p.data.year),
+      isPartOf: p.data.venue ? { '@type': 'Periodical', name: p.data.venue } : undefined,
+      url: link,
+      sameAs: link,
+    };
+  }),
+};
 const typeLabel: Record<string, string> = { journal: 'Journal', conference: 'Conference', preprint: 'Preprint', 'book-chapter': 'Book chapter', thesis: 'Thesis' };
 ---
 
-<Base title="Publications" description="Peer-reviewed publications from the ADaMS Lab.">
+<Base title="Publications" description={`${pubs.length} peer-reviewed journal papers, conference papers and preprints from the ADaMS Lab at the University of Alberta, on hybrid and additive manufacturing.`} schema={[pubSchema]}>
   <PageHero eyebrow="Publications" title="Publications" lead={`${pubs.length} publications in journals, conferences and preprints.`} image="/images/research/metal-am-2.jpg" />
 
   <section class="container-x py-12 sm:py-16">

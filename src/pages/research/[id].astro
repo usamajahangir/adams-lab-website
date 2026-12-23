@@ -18,7 +18,7 @@ const projects = FEATURES.projects ? (await getCollection('projects')).filter((p
 const featuredMedia = media.showcase.items.filter((m) => m.research === entry.id);
 ---
 
-<Base title={entry.data.short} description={entry.data.summary} image={entry.data.image}>
+<Base title={entry.data.short} description={entry.data.summary} image={entry.data.image} imageAlt={entry.data.title} crumbs={[["Research", "/research/"]]}>
   <PageHero eyebrow="Research platform" title={entry.data.title} lead={entry.data.summary} image={entry.data.image} />
 
   <section class="container-x grid gap-12 py-16 sm:py-20 lg:grid-cols-12">

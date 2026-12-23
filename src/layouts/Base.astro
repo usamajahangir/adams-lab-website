@@ -3,18 +3,44 @@ import '@/styles/global.css';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import { SITE } from '@/site';
+import { clip, jsonLd, breadcrumbs } from '@/lib/seo';
 
 interface Props {
   title?: string;
   description?: string;
   image?: string;
+  imageAlt?: string;
+  /** Open Graph type: 'profile' for team members, 'website' otherwise */
+  ogType?: 'website' | 'profile' | 'article';
+  /** Keep this page out of search results (e.g. 404) */
+  noindex?: boolean;
+  /** Breadcrumb trail below Home, e.g. [['Team', '/team/']]; the current page is added automatically */
+  crumbs?: [string, string][];
+  /** Extra schema.org objects for this page */
+  schema?: object[];
   /** Header floats over a dark hero (all pages except plain ones like 404) */
   overlayHeader?: boolean;
 }
-const { title, description = SITE.description, image = '/images/site/hero.jpg', overlayHeader = true } = Astro.props;
+const {
+  title,
+  description = SITE.description,
+  image = '/images/site/hero.jpg',
+  imageAlt,
+  ogType = 'website',
+  noindex = false,
+  crumbs = [],
+  schema = [],
+  overlayHeader = true,
+} = Astro.props;
 const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — ${SITE.fullName}`;
+const desc = clip(description);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image, Astro.site);
+const isHome = Astro.url.pathname === '/';
+const graph = [
+  ...(!isHome && title && !noindex ? [breadcrumbs([...crumbs, [title, Astro.url.pathname]])] : []),
+  ...schema,
+];
 ---
 
 <!doctype html>
@@ -23,18 +49,28 @@ const ogImage = new URL(image, Astro.site);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    <meta name="description" content={desc} />
+    {noindex ? <meta name="robots" content="noindex, follow" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#005c2d" />
+    <meta name="author" content={SITE.name} />
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content="en_CA" />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={desc} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={imageAlt ?? title ?? SITE.name} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={desc} />
+    <meta name="twitter:image" content={ogImage} />
+    {graph.length > 0 && (
+      <script type="application/ld+json" set:html={jsonLd({ '@context': 'https://schema.org', '@graph': graph })} />
+    )}
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
